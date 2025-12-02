@@ -1,0 +1,115 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  background-color: aliceblue;
+}
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.boxContainer {
+  display: flex;
+  border-radius: 30px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background-image: url(https://images.template.net/88719/free-spongebob-background-images-77l07.jpg);
+  height: 100%;
+  width: 100%;
+  margin: 30px;
+  border: 7px solid black;
+}
+.scoreContainer {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  background-color: rgb(162, 113, 211);
+  border: 7px solid black;
+  border-radius: 40px;
+  margin: 30px;
+  height: 900px;
+  width: 25%;
+  margin-left: 0;
+}
+.box {
+  position: relative;
+}
+.box img {
+  width: 150px;
+  height: 150px;
+  background-color: white;
+  margin: 12px;
+  border-radius: 20px;
+  border: 4px solid black;
+  object-fit: contain;
+}
+.box:hover {
+  cursor: pointer;
+  border-color: red;
+}
+.scoreTitle {
+  font-size: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.restart {
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  border: 4px solid black;
+  border-radius: 20px;
+  padding: 20px;
+  font-size: 30px;
+  color: black;
+  background-color: white;
+}
+.restart:hover {
+  cursor: pointer;
+  border-color: red;
+  color: red;
+}
+.ranking:hover {
+  cursor: pointer;
+  border-color: red;
+  color: red;
+}
+.ranking {
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  border: 4px solid black;
+  border-radius: 20px;
+  padding: 20px;
+  font-size: 30px;
+  color: black;
+  background-color: white;
+}
+.front {
+  transform: rotateY(90deg);
+  position: absolute;
+  transition: all ease-in 0.2s;
+}
+
+.flipped .front {
+  transform: rotateY(0deg);
+  transition-delay: 0.2s;
+}
+.back {
+  transition: all ease-in 0.2s;
+  transition-delay: 0.2s;
+}
+.flipped .back {
+  transform: rotateY(90deg);
+  transition-delay: 0s;
+}
